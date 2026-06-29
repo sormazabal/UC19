@@ -1,0 +1,36 @@
+{
+  "indication": "Epilepsy",
+  "medications": [
+    {
+      "name": "Levetiracetam",
+      "dose": "500 mg",
+      "frequency": "twice daily",
+      "timing": ["morning", "evening"],
+      "special_instructions": "Take with food if stomach upset occurs."
+    },
+    {
+      "name": "Lamotrigine",
+      "dose": "100 mg",
+      "frequency": "twice daily",
+      "timing": ["morning", "evening"],
+      "special_instructions": "Report any rash immediately — may signal Stevens-Johnson syndrome."
+    }
+  ],
+  "goals": [
+    "Achieve seizure freedom or maximum tolerated reduction",
+    "Maintain medication adherence >= 90%",
+    "Report any new or worsening side effects promptly",
+    "Avoid known personal seizure triggers"
+  ],
+  "hcp_name": "Dr. Rivera",
+  "hcp_phone": "555-0100",
+  "emergency_contact": "911",
+  "next_visit": "2026-07-15",
+  "quick_messages": [
+    "I took my medication on time today.",
+    "I missed a dose.",
+    "I had a seizure.",
+    "I am experiencing side effects.",
+    "I need a refill soon."
+  ]
+}

@@ -1,0 +1,39 @@
+[project]
+name = "uc19-patient-care-agent"
+version = "0.1.0"
+description = "Patient digital care and adherence agent — UCB AI Use Case 19"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit>=1.35.0",
+    "pandas>=2.2.0",
+    "numpy>=1.26.0",
+    "scikit-learn>=1.4.0",
+    "duckdb>=0.10.0",
+    "requests>=2.31.0",
+    "python-dotenv>=1.0.0",
+    "anthropic>=0.28.0",
+    "openai>=1.30.0",
+    "google-generativeai>=0.7.0",
+    "groq>=0.9.0",
+    "matplotlib>=3.11.0",
+]
+
+[project.optional-dependencies]
+uplift = [
+    "causalml>=0.15.0",   # production uplift trees; sklearn T-learner is the default
+    "econml>=0.15.0",     # EconML meta-learner swap (T/S/X-Learner)
+    "dowhy>=0.11.0",      # optional causal refutation
+]
+label-noise = [
+    "cleanlab>=2.5.0",    # used by scripts/audit_panel.py
+]
+private = [
+    "opendp>=0.10",       # DP cohort adherence figure in HCP escalation brief
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["care"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
