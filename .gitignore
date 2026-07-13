@@ -4,7 +4,10 @@ __pycache__/
 *.pyc
 *.pyo
 .venv/
+venv/
 .uv/
+.pytest_cache/
+data/synthea/
 *.egg-info/
 dist/
 .DS_Store
